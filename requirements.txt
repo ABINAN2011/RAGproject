@@ -1,0 +1,17 @@
+faiss-cpu
+sentence-transformers
+PyPDF2
+google-generativeai
+numpy
+fitz
+langchain_community
+langchain
+ipykernel
+python-dotenv
+bS4
+langchain-text-splitters
+langchain-huggingface
+google-generativeai>=0.2.2  # required for ChatGoogleGenerativeAI
+
+
+
