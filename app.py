@@ -4,9 +4,9 @@ import tempfile
 
 st.set_page_config(page_title="PDF Q&A chatbot", layout="wide")
 st.title("PDF Question Answering chatbot")
+ 
 
-
-uploaded_pdf = st.file_uploader("Upload a PDF file", type=["pdf"])
+uploaded_pdf = st.file_uploader("Upload a PDF file...", type=["pdf"])
 
 
 user_query = st.text_input("Enter your question about the PDF:")
@@ -30,3 +30,4 @@ if uploaded_pdf is not None and user_query:
 
     st.subheader("Answer:")
     st.write(answer)
+  

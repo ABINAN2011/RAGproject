@@ -24,7 +24,7 @@ def retrieve_top_k_chunks_faiss(query, chunks, faiss_index, k=3):
 
 
 def generate_answer_with_ollama(query, context):
-    llm = OllamaLLM(model="deepseek-r1:8b") 
+    llm = OllamaLLM(model="deepseek-r1:8b")
 
     prompt = f"""
     You are a helpful assistant. Answer the question based only on the context below.

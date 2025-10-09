@@ -11,7 +11,7 @@ python-dotenv
 bS4
 langchain-text-splitters
 langchain-huggingface
-google-generativeai>=0.2.2  # required for ChatGoogleGenerativeAI
+google-generativeai>=0.2.2 
 
 
 
